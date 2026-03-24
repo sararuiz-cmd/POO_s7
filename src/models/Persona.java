@@ -20,11 +20,11 @@ public class Persona {
     public Persona() {
     }
 
-    public Persona(String apellidos, String nombres, boolean sexo, LocalDate fechaNacimiento) {
+    public Persona(String apellidos, String nombres, LocalDate fechaNacimiento,boolean sexo) {
         this.apellidos = apellidos;
         this.nombres = nombres;
-        this.sexo = sexo;
         this.fechaNacimiento = fechaNacimiento;
+        this.sexo = sexo;
     }
     /**
      * Getters setters
